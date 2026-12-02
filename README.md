@@ -22,6 +22,8 @@ Built for Linux. Pull info on a target from leaked databases, paste sites, socia
 ## Install
 
 ```bash
+git clone https://github.com/LuciiModz/LuciiOsint.git
+cd LuciiOsint
 chmod +x install_linux.sh
 ./install_linux.sh
 ```
