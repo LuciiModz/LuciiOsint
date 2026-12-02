@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Data — never commit target profiles or intel
+LuciiOSINT/data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Config with API keys
+LuciiOSINT/config.local.json
+
+# Virtual envs (not used but just in case)
+venv/
+.venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

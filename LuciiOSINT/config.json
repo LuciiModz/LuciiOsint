@@ -1,0 +1,10 @@
+{
+  "hibp_api_key": "",
+  "dehashed_api_key": "",
+  "dehashed_email": "",
+  "shodan_api_key": "",
+  "data_dir": "~/.luciiosint/data",
+  "db_path": "~/.luciiosint/data/profiles.db",
+  "timeout": 10,
+  "max_results": 50
+}
